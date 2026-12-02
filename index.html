@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fcfcfc" />
+    <!-- Logo source: src/logoyy.png (512x512 web export generated into public/logoyy.png) -->
+    <link rel="icon" type="image/png" href="/logoyy.png" />
+    <link rel="apple-touch-icon" href="/logoyy.png" />
+    <title>IJA — The RWA lending layer on GIWA</title>
+    <meta
+      name="description"
+      content="IJA is an over-collateralized RWA lending protocol being built on GIWA. Supply assets to earn yield and borrow against tokenized collateral."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      // Apply the saved theme and language before first paint.
+      (function () {
+        try {
+          var s = localStorage.getItem('ija-theme');
+          document.documentElement.setAttribute('data-theme', s === 'dark' ? 'dark' : 'light');
+          var l = localStorage.getItem('ija-lang');
+          if (l === 'ko') {
+            document.documentElement.setAttribute('lang', 'ko');
+            document.title = 'IJA — GIWA의 RWA 렌딩 레이어';
+          }
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

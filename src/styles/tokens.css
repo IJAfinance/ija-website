@@ -1,0 +1,69 @@
+/* ============================================================
+   IJA design tokens — monochrome (black & white)
+   Light theme is the default.
+   ============================================================ */
+
+:root {
+  /* neutrals */
+  --neutral-50: 252, 252, 252;
+  --neutral-100: 245, 245, 245;
+  --neutral-150: 240, 240, 240;
+  --neutral-200: 235, 235, 235;
+  --neutral-250: 229, 229, 229;
+  --neutral-300: 212, 212, 212;
+  --neutral-400: 163, 163, 163;
+  --neutral-450: 121, 121, 121;
+  --neutral-500: 92, 92, 92;
+  --neutral-600: 43, 43, 43;
+  --neutral-650: 28, 28, 28;
+  --neutral-700: 23, 23, 23;
+  --neutral-750: 15, 15, 15;
+  --neutral-800: 10, 10, 10;
+
+  /* typography */
+  --font-sans: 'Roboto', system-ui, -apple-system, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  --font-mono: 'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, 'Apple SD Gothic Neo', 'Malgun Gothic', monospace;
+
+  /* dark semantic */
+  --text-primary: rgb(var(--neutral-50));
+  --text-secondary: rgb(var(--neutral-500));
+  --text-muted: rgb(var(--neutral-450));
+  --text-inverse: rgb(var(--neutral-700));
+  --bg-primary: rgb(var(--neutral-800));
+  --bg-subtle: rgb(var(--neutral-750));
+  --bg-secondary: rgb(var(--neutral-700));
+  --border-primary: rgb(var(--neutral-600));
+  --border-strong: rgb(var(--neutral-500));
+  --btn-primary-bg: rgb(var(--neutral-50));
+  --btn-primary-text: rgb(var(--neutral-700));
+  --btn-primary-hover: rgb(var(--neutral-100));
+  --btn-secondary-bg: rgb(var(--neutral-700));
+  --btn-secondary-hover: rgb(var(--neutral-650));
+  --hover: rgba(255, 255, 255, 0.06);
+  --header-bg: rgba(10, 10, 10, 0.85);
+
+  /* layout */
+  --radius: 2px;
+  --maxw: 1200px;
+  --header-h: 64px;
+  --gutter: 24px;
+}
+
+[data-theme='light'] {
+  --text-primary: rgb(var(--neutral-800));
+  --text-secondary: rgb(var(--neutral-400));
+  --text-muted: rgb(var(--neutral-450));
+  --text-inverse: rgb(var(--neutral-150));
+  --bg-primary: rgb(var(--neutral-50));
+  --bg-subtle: rgb(var(--neutral-100));
+  --bg-secondary: rgb(var(--neutral-150));
+  --border-primary: rgb(var(--neutral-250));
+  --border-strong: rgb(var(--neutral-300));
+  --btn-primary-bg: rgb(var(--neutral-800));
+  --btn-primary-text: rgb(var(--neutral-150));
+  --btn-primary-hover: rgb(var(--neutral-700));
+  --btn-secondary-bg: rgb(var(--neutral-100));
+  --btn-secondary-hover: rgb(var(--neutral-150));
+  --hover: rgba(10, 10, 10, 0.04);
+  --header-bg: rgba(252, 252, 252, 0.85);
+}
